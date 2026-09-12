@@ -1,0 +1,23 @@
+{
+  "name": ".edu Email Benefits Hub",
+  "short_name": "Edu Benefits",
+  "start_url": "/",
+  "display": "minimal-ui",
+  "background_color": "#0f172a",
+  "theme_color": "#0066ff",
+  "description": "204+ verified student benefits searchable in one place.",
+  "icons": [
+    {
+      "src": "/public/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/public/apple-touch-icon.svg",
+      "sizes": "180x180",
+      "type": "image/svg+xml",
+      "purpose": "apple-touch-icon"
+    }
+  ]
+}

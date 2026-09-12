@@ -1,0 +1,2858 @@
+[
+  {
+    "name": "GitHub Student Developer Pack",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Requires re-verification",
+    "verification": ".edu email or Student Pack",
+    "link": "https://education.github.com/pack",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "github-student-developer-pack"
+  },
+  {
+    "name": "GitHub Pro",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Ends after eligibility",
+    "verification": ".edu email or Student Pack",
+    "link": "https://github.com/education/students",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "github-pro"
+  },
+  {
+    "name": "JetBrains All Products Pack",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "Educational use",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.jetbrains.com/academy/student-pack/",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "jetbrains-all-products-pack"
+  },
+  {
+    "name": "Azure for Students",
+    "category": "Cloud Services & Credits",
+    "type": "credits",
+    "desc": "Credit limits",
+    "verification": ".edu email or Student Pack",
+    "link": "https://azure.microsoft.com/free/students/",
+    "tags": [
+      "credits",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "azure-for-students"
+  },
+  {
+    "name": "AWS Educate",
+    "category": "Cloud Services & Credits",
+    "type": "credits",
+    "desc": "Training focused",
+    "verification": ".edu email or Student Pack",
+    "link": "https://aws.amazon.com/education/awseducate/",
+    "tags": [
+      "credits",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "aws-educate"
+  },
+  {
+    "name": "Notion Education Plus",
+    "category": "Productivity & Office",
+    "type": "free",
+    "desc": "Annual verification",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.notion.com/product/notion-for-education",
+    "tags": [
+      "free",
+      "productivity"
+    ],
+    "source": "csv",
+    "id": "notion-education-plus"
+  },
+  {
+    "name": "Figma Education",
+    "category": "Design & Creative Tools",
+    "type": "free",
+    "desc": "Education use",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.figma.com/education/",
+    "tags": [
+      "free",
+      "design"
+    ],
+    "source": "csv",
+    "id": "figma-education"
+  },
+  {
+    "name": "Autodesk Education",
+    "category": "Design & Creative Tools",
+    "type": "free",
+    "desc": "Non-commercial",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.autodesk.com/education/home",
+    "tags": [
+      "free",
+      "design"
+    ],
+    "source": "csv",
+    "id": "autodesk-education"
+  },
+  {
+    "name": "Canva Education",
+    "category": "Design & Creative Tools",
+    "type": "free",
+    "desc": "Program restrictions",
+    "verification": "Student verification",
+    "link": "https://www.canva.com/education/",
+    "tags": [
+      "free",
+      "design"
+    ],
+    "source": "csv",
+    "id": "canva-education"
+  },
+  {
+    "name": "Microsoft 365 Education",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "School participation",
+    "verification": "Student verification",
+    "link": "https://www.microsoft.com/education",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "microsoft-365-education"
+  },
+  {
+    "name": "Bio Link",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Link in bio - the clickable URL that you can add to your profile section",
+    "verification": ".edu email or Student Pack",
+    "link": "https://bio.link/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "bio-link"
+  },
+  {
+    "name": "AnyDesk Student",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "All Anydesk Product Licenses while you are student",
+    "verification": ".edu email or Student Pack",
+    "link": "https://anydesk.com/en/education/free-for-students",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "anydesk-student"
+  },
+  {
+    "name": "Spotify premium student discount",
+    "category": "Professional & Entertainment",
+    "type": "discount",
+    "desc": "Student Discount as low as INR66/month",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.spotify.com/in-en/student/",
+    "tags": [
+      "discount",
+      "professional"
+    ],
+    "source": "csv",
+    "id": "spotify-premium-student-discount"
+  },
+  {
+    "name": "VS Enterprise",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Visual Studio Code Enterprise Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://visualstudio.microsoft.com/students/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "vs-enterprise"
+  },
+  {
+    "name": "Notion Pro",
+    "category": "Productivity & Office",
+    "type": "free",
+    "desc": "Notion Pro for lifetime for students",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.notion.so/product/notion-for-education",
+    "tags": [
+      "free",
+      "productivity"
+    ],
+    "source": "csv",
+    "id": "notion-pro"
+  },
+  {
+    "name": "Last Pass",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "6 months subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.lastpass.com",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "last-pass"
+  },
+  {
+    "name": "eSurveyCreator",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Student License while you are student",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.surveyhero.com/esurveycreator-is-now-surveyhero",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "esurveycreator"
+  },
+  {
+    "name": "LucidChart",
+    "category": "Productivity & Office",
+    "type": "free",
+    "desc": "Lifetime free suscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.lucidchart.com/pages/",
+    "tags": [
+      "free",
+      "productivity"
+    ],
+    "source": "csv",
+    "id": "lucidchart"
+  },
+  {
+    "name": "Prezi",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Lifetime Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://prezi.com/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "prezi"
+  },
+  {
+    "name": "BlackBerry QNX",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Lifetime Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://blackberry.qnx.com/en",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "blackberry-qnx"
+  },
+  {
+    "name": "Namecheap.com",
+    "category": "Productivity & Office",
+    "type": "free",
+    "desc": "1 years .me TLD domain & 1 year SSL Certificate",
+    "verification": ".edu email or Student Pack",
+    "link": "https://nc.me/",
+    "tags": [
+      "free",
+      "productivity"
+    ],
+    "source": "csv",
+    "id": "namecheapcom"
+  },
+  {
+    "name": "Name.com",
+    "category": "Productivity & Office",
+    "type": "free",
+    "desc": "One year domain and Advance Security SSL Sertificate",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.name.com/partner/github-students",
+    "tags": [
+      "free",
+      "productivity"
+    ],
+    "source": "csv",
+    "id": "namecom"
+  },
+  {
+    "name": "Educative",
+    "category": "Learning Platforms",
+    "type": "free",
+    "desc": "6 Months Validity with 60+ courses",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.educative.io/github-students",
+    "tags": [
+      "free",
+      "learning platforms"
+    ],
+    "source": "csv",
+    "id": "educative"
+  },
+  {
+    "name": "Github",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Github pro package",
+    "verification": ".edu email or Student Pack",
+    "link": "https://education.github.com/benefits/offers",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "github"
+  },
+  {
+    "name": "Microsoft Azure",
+    "category": "Cloud Services & Credits",
+    "type": "credits",
+    "desc": "25+ microsoft cloud services + $100.00 in Azure credit",
+    "verification": ".edu email or Student Pack",
+    "link": "https://azure.microsoft.com/en-in/free/students/",
+    "tags": [
+      "credits",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "microsoft-azure"
+  },
+  {
+    "name": "Unity",
+    "category": "Professional & Entertainment",
+    "type": "free",
+    "desc": "Lifetime",
+    "verification": ".edu email or Student Pack",
+    "link": "https://unity.com/products/unity-student",
+    "tags": [
+      "free",
+      "professional"
+    ],
+    "source": "csv",
+    "id": "unity"
+  },
+  {
+    "name": "Jetbrains",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "Annual Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.jetbrains.com/education/",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "jetbrains"
+  },
+  {
+    "name": "Digital Ocean",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "$50 Credit",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.digitalocean.com/github-students/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "digital-ocean"
+  },
+  {
+    "name": "Bootstrap Studio",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Studio License",
+    "verification": ".edu email or Student Pack",
+    "link": "https://bootstrapstudio.io/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "bootstrap-studio"
+  },
+  {
+    "name": "Frontend Masters",
+    "category": "Learning Platforms",
+    "type": "free",
+    "desc": "6 Months Validity",
+    "verification": ".edu email or Student Pack",
+    "link": "https://frontendmasters.com/welcome/github-student-developers/",
+    "tags": [
+      "free",
+      "learning platforms"
+    ],
+    "source": "csv",
+    "id": "frontend-masters"
+  },
+  {
+    "name": "Heroku",
+    "category": "Cloud Services & Credits",
+    "type": "credits",
+    "desc": "Hobby Dyno",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.heroku.com/students",
+    "tags": [
+      "credits",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "heroku"
+  },
+  {
+    "name": ".tech Domains",
+    "category": "Professional & Entertainment",
+    "type": "free",
+    "desc": ".tech domain 1 year validity + 2 emails + 100 MB storage",
+    "verification": ".edu email or Student Pack",
+    "link": "https://get.tech/github-student-developer-pack",
+    "tags": [
+      "free",
+      "professional"
+    ],
+    "source": "csv",
+    "id": "tech-domains"
+  },
+  {
+    "name": "PomoDone",
+    "category": "Productivity & Office",
+    "type": "free",
+    "desc": "Lite Plan for 2 years",
+    "verification": ".edu email or Student Pack",
+    "link": "https://pomodoneapp.com/pomodoro-timer-for-students.html",
+    "tags": [
+      "free",
+      "productivity"
+    ],
+    "source": "csv",
+    "id": "pomodone"
+  },
+  {
+    "name": "GitKraken",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "GitKraken Pro Kit",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.gitkraken.com/github-student-developer-pack-bundle",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "gitkraken"
+  },
+  {
+    "name": "termius",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Premium Plan",
+    "verification": ".edu email or Student Pack",
+    "link": "https://termius.com/education",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "termius"
+  },
+  {
+    "name": "DataCamp",
+    "category": "Learning Platforms",
+    "type": "free",
+    "desc": "3 months plan",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.datacamp.com/pricing/student",
+    "tags": [
+      "free",
+      "learning platforms"
+    ],
+    "source": "csv",
+    "id": "datacamp"
+  },
+  {
+    "name": "One Month",
+    "category": "Learning Platforms",
+    "type": "free",
+    "desc": "30 days subsription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://onemonth.com/github/students",
+    "tags": [
+      "free",
+      "learning platforms"
+    ],
+    "source": "csv",
+    "id": "one-month"
+  },
+  {
+    "name": "Education Host",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "1 Year Plan + Upgrade plan discount",
+    "verification": ".edu email or Student Pack",
+    "link": "https://github-students.educationhost.co.uk/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "education-host"
+  },
+  {
+    "name": "Interview Cake",
+    "category": "Learning Platforms",
+    "type": "free",
+    "desc": "3 weeks Plan",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.interviewcake.com/github-students",
+    "tags": [
+      "free",
+      "learning platforms"
+    ],
+    "source": "csv",
+    "id": "interview-cake"
+  },
+  {
+    "name": "MongoDB",
+    "category": "Learning Platforms",
+    "type": "free",
+    "desc": "$200 credit + Courses + Certification",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.mongodb.com/students",
+    "tags": [
+      "free",
+      "learning platforms"
+    ],
+    "source": "csv",
+    "id": "mongodb"
+  },
+  {
+    "name": "GitHub Campus Experts",
+    "category": "Learning Platforms",
+    "type": "free",
+    "desc": "Complete Course",
+    "verification": ".edu email or Student Pack",
+    "link": "https://education.github.com/experts",
+    "tags": [
+      "free",
+      "learning platforms"
+    ],
+    "source": "csv",
+    "id": "github-campus-experts"
+  },
+  {
+    "name": "iconscout",
+    "category": "Design & Creative Tools",
+    "type": "free",
+    "desc": "1 year Subscription + 60 Premiums icons",
+    "verification": ".edu email or Student Pack",
+    "link": "https://iconscout.com/",
+    "tags": [
+      "free",
+      "design"
+    ],
+    "source": "csv",
+    "id": "iconscout"
+  },
+  {
+    "name": "twilio",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "$50 credit + APIs",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.twilio.com/blog/twilio-perks-students-and-educators-now-available-github-education",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "twilio"
+  },
+  {
+    "name": "testmail.app",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "Essential plan",
+    "verification": ".edu email or Student Pack",
+    "link": "https://testmail.app/",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "testmailapp"
+  },
+  {
+    "name": "Polypane",
+    "category": "Design & Creative Tools",
+    "type": "free",
+    "desc": "1 year subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://polypane.app/github-students/",
+    "tags": [
+      "free",
+      "design"
+    ],
+    "source": "csv",
+    "id": "polypane"
+  },
+  {
+    "name": "Pageclip",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "Basic Plan subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://pageclip.co/github-students",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "pageclip"
+  },
+  {
+    "name": "next.tech",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "1 year Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://next.tech/",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "nexttech"
+  },
+  {
+    "name": "ATOM",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Annual Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://atomlearning.co.uk/pricing",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "atom"
+  },
+  {
+    "name": "Arduino Education",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "6 months Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.arduino.cc/education/explore-iot-kit",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "arduino-education"
+  },
+  {
+    "name": "Typeform",
+    "category": "Productivity & Office",
+    "type": "free",
+    "desc": "1 year Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://product.typeform.com/github/",
+    "tags": [
+      "free",
+      "productivity"
+    ],
+    "source": "csv",
+    "id": "typeform"
+  },
+  {
+    "name": "netwise.",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "1 year Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.netwise.co.uk/students/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "netwise"
+  },
+  {
+    "name": "HazeOver",
+    "category": "Productivity & Office",
+    "type": "free",
+    "desc": "Lifetime",
+    "verification": ".edu email or Student Pack",
+    "link": "https://hazeover.com/",
+    "tags": [
+      "free",
+      "productivity"
+    ],
+    "source": "csv",
+    "id": "hazeover"
+  },
+  {
+    "name": "ICONS8",
+    "category": "Design & Creative Tools",
+    "type": "free",
+    "desc": "3 Months unlimited Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://icons8.com/github-students",
+    "tags": [
+      "free",
+      "design"
+    ],
+    "source": "csv",
+    "id": "icons8"
+  },
+  {
+    "name": "Mailgun",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "12 months subscription + 20",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.mailgun.com/github-students/",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "mailgun"
+  },
+  {
+    "name": "Go Rails",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "12 months subcription – Video Lessons",
+    "verification": ".edu email or Student Pack",
+    "link": "https://gorails.com/github-students",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "go-rails"
+  },
+  {
+    "name": "Rhino3D",
+    "category": "Design & Creative Tools",
+    "type": "free",
+    "desc": "Rhino3D Educational License",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.rhino3d.com/for/education/",
+    "tags": [
+      "free",
+      "design"
+    ],
+    "source": "csv",
+    "id": "rhino3d"
+  },
+  {
+    "name": "Enscape",
+    "category": "Design & Creative Tools",
+    "type": "free",
+    "desc": "Enscape educational license",
+    "verification": ".edu email or Student Pack",
+    "link": "https://enscape3d.com/educational-license/",
+    "tags": [
+      "free",
+      "design"
+    ],
+    "source": "csv",
+    "id": "enscape"
+  },
+  {
+    "name": "Chaos",
+    "category": "Design & Creative Tools",
+    "type": "free",
+    "desc": "Student License",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.chaos.com/education/students",
+    "tags": [
+      "free",
+      "design"
+    ],
+    "source": "csv",
+    "id": "chaos"
+  },
+  {
+    "name": "QT",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "QT Educational License",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.qt.io/qt-educational-license",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "qt"
+  },
+  {
+    "name": "Copyright.com",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Student License",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.copyright.com/solutions-annual-copyright-license-student-assessments/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "copyrightcom"
+  },
+  {
+    "name": "cPanel",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Educational License",
+    "verification": ".edu email or Student Pack",
+    "link": "https://support.cpanel.net/hc/en-us/articles/1500005429921-cPanel-Education-Licenses",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "cpanel"
+  },
+  {
+    "name": "Figma pro",
+    "category": "Design & Creative Tools",
+    "type": "free",
+    "desc": "Figma Pro License",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.figma.com/education/",
+    "tags": [
+      "free",
+      "design"
+    ],
+    "source": "csv",
+    "id": "figma-pro"
+  },
+  {
+    "name": "Gurobi",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Student License",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.gurobi.com/academia/academic-program-and-licenses/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "gurobi"
+  },
+  {
+    "name": "Shapr3d",
+    "category": "Design & Creative Tools",
+    "type": "free",
+    "desc": "Student License 1 Year",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.shapr3d.com/education",
+    "tags": [
+      "free",
+      "design"
+    ],
+    "source": "csv",
+    "id": "shapr3d"
+  },
+  {
+    "name": "Gliffy",
+    "category": "Design & Creative Tools",
+    "type": "free",
+    "desc": "Free account for active students",
+    "verification": ".edu email or Student Pack",
+    "link": "https://help.gliffy.com/online/Content/GliffyOnline/free_for_students.htm",
+    "tags": [
+      "free",
+      "design"
+    ],
+    "source": "csv",
+    "id": "gliffy"
+  },
+  {
+    "name": "Portfolio Box Pro",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Student License",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.portfoliobox.net/students",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "portfolio-box-pro"
+  },
+  {
+    "name": "Lumion Pro",
+    "category": "Design & Creative Tools",
+    "type": "free",
+    "desc": "Student License",
+    "verification": ".edu email or Student Pack",
+    "link": "https://lumion.com/educational-licenses.html",
+    "tags": [
+      "free",
+      "design"
+    ],
+    "source": "csv",
+    "id": "lumion-pro"
+  },
+  {
+    "name": "Tableau Desktop",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "1 Year free Student License",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.tableau.com/academic/students",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "tableau-desktop"
+  },
+  {
+    "name": "Tableau Prep Builder",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "1 Year Student License",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.tableau.com/products/prep",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "tableau-prep-builder"
+  },
+  {
+    "name": "THINKFUL",
+    "category": "Learning Platforms",
+    "type": "free",
+    "desc": "1 Month Web Development",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.thinkful.com/blog/github-adds-thinkful-to-student-developer-pack/",
+    "tags": [
+      "free",
+      "learning platforms"
+    ],
+    "source": "csv",
+    "id": "thinkful"
+  },
+  {
+    "name": "Invision App",
+    "category": "Design & Creative Tools",
+    "type": "free",
+    "desc": "Free while you are student",
+    "verification": ".edu email or Student Pack",
+    "link": "https://support.invisionapp.com/hc/en-us",
+    "tags": [
+      "free",
+      "design"
+    ],
+    "source": "csv",
+    "id": "invision-app"
+  },
+  {
+    "name": "Basecamp account",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Free account for teachers and students",
+    "verification": ".edu email or Student Pack",
+    "link": "https://basecamp.com/discounts",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "basecamp-account"
+  },
+  {
+    "name": "Amazon Prime Student (.com)",
+    "category": "Professional & Entertainment",
+    "type": "discount",
+    "desc": "6 month Prime + prime videos(all region) + deals 7 discounts",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.amazon.in/b?ie=UTF8&node=15307611031",
+    "tags": [
+      "discount",
+      "professional"
+    ],
+    "source": "csv",
+    "id": "amazon-prime-student-com"
+  },
+  {
+    "name": "Unidays",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Student Discounts",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.myunidays.com/US/en-US",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "unidays"
+  },
+  {
+    "name": "SheerID",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Student Discount",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.sheerid.com/shoppers/studentdeals/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "sheerid"
+  },
+  {
+    "name": "OnTheHub",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "\"Discounts on softwares for Stdents",
+    "verification": ".edu email or Student Pack",
+    "link": "https://onthehub.com/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "onthehub"
+  },
+  {
+    "name": "PTC student",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Student License",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.ptc.com/en/products/education/free-software/creo-college-download",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "ptc-student"
+  },
+  {
+    "name": "Intel education software",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Student License",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.intel.com/content/www/us/en/education/intel-education.html",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "intel-education-software"
+  },
+  {
+    "name": "Newegg Premier",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Discounts",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.newegg.com/neweggpremier",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "newegg-premier"
+  },
+  {
+    "name": "Mnx.io",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "$50 credit in cloud hosting for students",
+    "verification": ".edu email or Student Pack",
+    "link": "https://mnx.io/pricing",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "mnxio"
+  },
+  {
+    "name": "DNS simple",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "DNS Simple student license",
+    "verification": ".edu email or Student Pack",
+    "link": "https://dnsimple.com/signup",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "dns-simple"
+  },
+  {
+    "name": "Send grid",
+    "category": "Software & Development",
+    "type": "credits",
+    "desc": "Student License",
+    "verification": ".edu email or Student Pack",
+    "link": "https://sendgrid.com/pricing/",
+    "tags": [
+      "credits",
+      "software"
+    ],
+    "source": "csv",
+    "id": "send-grid"
+  },
+  {
+    "name": "Orchestrate.io",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "Free developer account",
+    "verification": ".edu email or Student Pack",
+    "link": "https://orchestration.io/",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "orchestrateio"
+  },
+  {
+    "name": "Bitnami",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "Student License free",
+    "verification": ".edu email or Student Pack",
+    "link": "https://bitnami.com/",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "bitnami"
+  },
+  {
+    "name": "Crowdflower",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Student License",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.truelancer.com/crowdflower-online-jobs-freelancer-job",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "crowdflower"
+  },
+  {
+    "name": "Squarespace",
+    "category": "Design & Creative Tools",
+    "type": "free",
+    "desc": "Discount and Free months",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.squarespace.com/coupons",
+    "tags": [
+      "free",
+      "design"
+    ],
+    "source": "csv",
+    "id": "squarespace"
+  },
+  {
+    "name": "Students beans",
+    "category": "Software & Development",
+    "type": "discount",
+    "desc": "Membership ID",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.studentbeans.com/student-discount/uk/all",
+    "tags": [
+      "discount",
+      "software"
+    ],
+    "source": "csv",
+    "id": "students-beans"
+  },
+  {
+    "name": "Themescale",
+    "category": "Design & Creative Tools",
+    "type": "free",
+    "desc": "Wordpress themes license for 1 year",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.timescale.com/",
+    "tags": [
+      "free",
+      "design"
+    ],
+    "source": "csv",
+    "id": "themescale"
+  },
+  {
+    "name": "Hexagon Geospatail",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "Student License",
+    "verification": ".edu email or Student Pack",
+    "link": "https://hexagon.com/company/divisions/safety-infrastructure-geospatial/education-program",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "hexagon-geospatail"
+  },
+  {
+    "name": "Axure education",
+    "category": "Design & Creative Tools",
+    "type": "free",
+    "desc": "Student License",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.axure.com/edu",
+    "tags": [
+      "free",
+      "design"
+    ],
+    "source": "csv",
+    "id": "axure-education"
+  },
+  {
+    "name": "replit",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "3 months Hackers Plan",
+    "verification": ".edu email or Student Pack",
+    "link": "https://replit.com/site/github-students",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "replit"
+  },
+  {
+    "name": "Bhphotovideo",
+    "category": "Professional & Entertainment",
+    "type": "free",
+    "desc": "Student License",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.bhphotovideo.com/find/eduAdvantage.jsp",
+    "tags": [
+      "free",
+      "professional"
+    ],
+    "source": "csv",
+    "id": "bhphotovideo"
+  },
+  {
+    "name": "Flatiron School",
+    "category": "Learning Platforms",
+    "type": "free",
+    "desc": "1 month Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://flatironschool.com/",
+    "tags": [
+      "free",
+      "learning platforms"
+    ],
+    "source": "csv",
+    "id": "flatiron-school"
+  },
+  {
+    "name": "IMGBOT",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "Free Image Optimisation",
+    "verification": ".edu email or Student Pack",
+    "link": "https://github.com/marketplace/imgbot/plan/MLP_kgDNGw8#pricing-and-setup",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "imgbot"
+  },
+  {
+    "name": "POPSQL",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Premium Plan",
+    "verification": ".edu email or Student Pack",
+    "link": "https://popsql.com/github-students",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "popsql"
+  },
+  {
+    "name": "DATADOG",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "Pro Account + 10 Servers + 2 Years Plan",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.datadoghq.com/blog/datadog-github-student-developer-pack/",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "datadog"
+  },
+  {
+    "name": "Kodika.io",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "Unlimited Pro Plan 6 Months – Build iOS Applications",
+    "verification": ".edu email or Student Pack",
+    "link": "https://kodika.io/pricing/",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "kodikaio"
+  },
+  {
+    "name": "Stripe",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "No transaction fee on $1000 Revenue",
+    "verification": ".edu email or Student Pack",
+    "link": "https://stripe.com/",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "stripe"
+  },
+  {
+    "name": "Adafruit",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "1 year subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.adafruit.com/github-students",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "adafruit"
+  },
+  {
+    "name": "Dashlane",
+    "category": "Productivity & Office",
+    "type": "free",
+    "desc": "6 Months premium plan",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.dashlane.com/github-students",
+    "tags": [
+      "free",
+      "productivity"
+    ],
+    "source": "csv",
+    "id": "dashlane"
+  },
+  {
+    "name": "Travis CI",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Open Source",
+    "verification": ".edu email or Student Pack",
+    "link": "https://education.travis-ci.com/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "travis-ci"
+  },
+  {
+    "name": "ScrapingHub",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "1 free scrapy Cloud Unit",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.scrapinghub.com/",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "scrapinghub"
+  },
+  {
+    "name": "Covalence",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "1 month Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.covalence.io/",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "covalence"
+  },
+  {
+    "name": "deepsource",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "Pro Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://deepsource.io/",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "deepsource"
+  },
+  {
+    "name": "TOWER",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Pro Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.git-tower.com/students/windows",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "tower"
+  },
+  {
+    "name": "Gitpod",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "6 months personal plan subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://gitpod.io/plans/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "gitpod"
+  },
+  {
+    "name": "Sentry",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "Unlimited team members and 10GB attachments per month for free",
+    "verification": ".edu email or Student Pack",
+    "link": "https://sentry.io/for/education/",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "sentry"
+  },
+  {
+    "name": "XOJO",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Desktop License",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.xojo.com/githubstudent/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "xojo"
+  },
+  {
+    "name": "Working Copy",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Pro Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://workingcopy.app/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "working-copy"
+  },
+  {
+    "name": "CryptoLens",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Create up to 10 licenses and any number of end users for free",
+    "verification": ".edu email or Student Pack",
+    "link": "https://app.cryptolens.io/user/githubstudent",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "cryptolens"
+  },
+  {
+    "name": "Jaamly",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "6 Months startup plan",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.jaamly.com/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "jaamly"
+  },
+  {
+    "name": "BrowserStack",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Automate 1 year plan",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.browserstack.com/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "browserstack"
+  },
+  {
+    "name": "Freshpoint",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Growth Plan",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.freshpoint.com/news/page/6/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "freshpoint"
+  },
+  {
+    "name": "blackfire.io",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "Profiler Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://blackfire.io/",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "blackfireio"
+  },
+  {
+    "name": "Neve’s",
+    "category": "Design & Creative Tools",
+    "type": "free",
+    "desc": "1 year agency wordpress theme",
+    "verification": ".edu email or Student Pack",
+    "link": "https://themeisle.com/github-students/",
+    "tags": [
+      "free",
+      "design"
+    ],
+    "source": "csv",
+    "id": "neves"
+  },
+  {
+    "name": "Codecov",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "Public & Private repositories",
+    "verification": ".edu email or Student Pack",
+    "link": "https://about.codecov.io/",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "codecov"
+  },
+  {
+    "name": "CART",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "2 Years Premium Plan",
+    "verification": ".edu email or Student Pack",
+    "link": "https://cart.org/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "cart"
+  },
+  {
+    "name": "Customerly",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "6 months pro plan",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.customerly.io/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "customerly"
+  },
+  {
+    "name": "SQLGATE",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "1 Years Plan Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.sqlgate.com/pricing/subscription?language=en",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "sqlgate"
+  },
+  {
+    "name": "Vaadin",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "Pro Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://vaadin.com/student-program",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "vaadin"
+  },
+  {
+    "name": "Restyled",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "Private Repositories",
+    "verification": ".edu email or Student Pack",
+    "link": "https://restyled.io/",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "restyled"
+  },
+  {
+    "name": "Deepscan",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "6 Months premium plan",
+    "verification": ".edu email or Student Pack",
+    "link": "https://deepscan.io/github-student-pack",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "deepscan"
+  },
+  {
+    "name": "Weglot",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "1 year",
+    "verification": ".edu email or Student Pack",
+    "link": "https://weglot.com/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "weglot"
+  },
+  {
+    "name": "CodeScene",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "Private Github repositories",
+    "verification": ".edu email or Student Pack",
+    "link": "https://codescene.com/github-students",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "codescene"
+  },
+  {
+    "name": "Simple Analytics",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "1 year subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://simpleanalytics.com/students",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "simple-analytics"
+  },
+  {
+    "name": "USE together",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "1 year subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.usetogether.com/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "use-together"
+  },
+  {
+    "name": "Algolia",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "1 year subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.algolia.com/",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "algolia"
+  },
+  {
+    "name": "Better Code Hub",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "Individual License & Access private repos",
+    "verification": ".edu email or Student Pack",
+    "link": "https://bettercodehub.com/github-student-developer-pack",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "better-code-hub"
+  },
+  {
+    "name": "Daily BOT",
+    "category": "Productivity & Office",
+    "type": "free",
+    "desc": "6 Months Business",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.dailybot.com/pricing",
+    "tags": [
+      "free",
+      "productivity"
+    ],
+    "source": "csv",
+    "id": "daily-bot"
+  },
+  {
+    "name": "POEditor",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "1 year subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://poeditor.com/blog/translation-localization-educational-projects/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "poeditor"
+  },
+  {
+    "name": "Honeybadger.io",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "1 year subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.honeybadger.io/github-students/",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "honeybadgerio"
+  },
+  {
+    "name": "Kaltura",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "$10K/year Credits",
+    "verification": ".edu email or Student Pack",
+    "link": "https://corp.kaltura.com/",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "kaltura"
+  },
+  {
+    "name": "astra",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "6 months Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.getastra.com/github-student-developer-pack",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "astra"
+  },
+  {
+    "name": "Pushbots",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "6 months Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://pushbots.com/for/education/",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "pushbots"
+  },
+  {
+    "name": "LingoHub",
+    "category": "Productivity & Office",
+    "type": "free",
+    "desc": "\"Professional Plan with 10",
+    "verification": ".edu email or Student Pack",
+    "link": "https://lingohub.com/github-students",
+    "tags": [
+      "free",
+      "productivity"
+    ],
+    "source": "csv",
+    "id": "lingohub"
+  },
+  {
+    "name": "Sider",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "Standard",
+    "verification": ".edu email or Student Pack",
+    "link": "https://sider.ai/",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "sider"
+  },
+  {
+    "name": "Blockchair",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "100",
+    "verification": ".edu email or Student Pack",
+    "link": "https://blockchair.com/",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "blockchair"
+  },
+  {
+    "name": "Datree:Combat misconfigurations",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "Pro Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.datree.io/",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "datreecombat-misconfigurations"
+  },
+  {
+    "name": "EverSQL",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "6 months Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.eversql.com/github-students/",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "eversql"
+  },
+  {
+    "name": "baremetrics",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "Free Baremetrics to $2.5K monthly recurring revenue",
+    "verification": ".edu email or Student Pack",
+    "link": "https://baremetrics.com/github-students",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "baremetrics"
+  },
+  {
+    "name": "LambdaTEST",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "1 year Live Plan",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.lambdatest.com/github-students",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "lambdatest"
+  },
+  {
+    "name": "Sqlsmash",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "Standard Plan",
+    "verification": ".edu email or Student Pack",
+    "link": "https://sqlsmash.com/buy.html",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "sqlsmash"
+  },
+  {
+    "name": "Wisej",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "Premium plus plan",
+    "verification": ".edu email or Student Pack",
+    "link": "https://wisej.com/",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "wisej"
+  },
+  {
+    "name": "AccessLint",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "Access public and Private repos",
+    "verification": ".edu email or Student Pack",
+    "link": "https://github.com/AccessLint",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "accesslint"
+  },
+  {
+    "name": "appfigures",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "1 year premium plan",
+    "verification": ".edu email or Student Pack",
+    "link": "https://appfigures.com/landing/github-student",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "appfigures"
+  },
+  {
+    "name": "logDNA",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "50GB/monthly 1 year plan",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.mezmo.com/blog/get-a-free-logdna-account-in-the-github-student-developer-pack",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "logdna"
+  },
+  {
+    "name": "Sofy",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "6 Months premium plan",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.sofy.com/student",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "sofy"
+  },
+  {
+    "name": "Transloadit",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "10 GB Startup Plan",
+    "verification": ".edu email or Student Pack",
+    "link": "https://transloadit.com/github-students/",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "transloadit"
+  },
+  {
+    "name": "Phrase",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "12 months premium plan",
+    "verification": ".edu email or Student Pack",
+    "link": "https://bit.ly/PhraseOffer",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "phrase"
+  },
+  {
+    "name": "Coveralls",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "Unlimited private repos access",
+    "verification": ".edu email or Student Pack",
+    "link": "https://coveralls.io/github-students",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "coveralls"
+  },
+  {
+    "name": "Yakindu",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "12 months premium",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.itemis.com/en/yakindu/state-machine/yakindu-universities/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "yakindu"
+  },
+  {
+    "name": "Crowdin",
+    "category": "Productivity & Office",
+    "type": "free",
+    "desc": "12 months premium",
+    "verification": ".edu email or Student Pack",
+    "link": "https://crowdin.com/page/github-students",
+    "tags": [
+      "free",
+      "productivity"
+    ],
+    "source": "csv",
+    "id": "crowdin"
+  },
+  {
+    "name": "Transifex",
+    "category": "Productivity & Office",
+    "type": "free",
+    "desc": "6 Months premium",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.transifex.com/pricing/",
+    "tags": [
+      "free",
+      "productivity"
+    ],
+    "source": "csv",
+    "id": "transifex"
+  },
+  {
+    "name": "Minecraft Educational License",
+    "category": "Professional & Entertainment",
+    "type": "free",
+    "desc": "Educational License of Minecraft",
+    "verification": ".edu email or Student Pack",
+    "link": "https://education.minecraft.net/en-us/licensing",
+    "tags": [
+      "free",
+      "professional"
+    ],
+    "source": "csv",
+    "id": "minecraft-educational-license"
+  },
+  {
+    "name": "Udemy Coupons for Music Online Courses",
+    "category": "Learning Platforms",
+    "type": "free",
+    "desc": "Learn Rs 700 at Udemy",
+    "verification": ".edu email or Student Pack",
+    "link": "https://udemy.com",
+    "tags": [
+      "free",
+      "learning platforms"
+    ],
+    "source": "csv",
+    "id": "udemy-coupons-for-music-online-courses"
+  },
+  {
+    "name": "Testbook Offer for Visa Cards",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Up to 60% OFF + 15% OFF on Testbook Pass",
+    "verification": ".edu email or Student Pack",
+    "link": "https://testbook.com/offers/5c6d38b3fdb8bb27ca727f62",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "testbook-offer-for-visa-cards"
+  },
+  {
+    "name": "Clean My Mac",
+    "category": "Software & Development",
+    "type": "discount",
+    "desc": "30% off on lifetime edition and annual plans",
+    "verification": ".edu email or Student Pack",
+    "link": "https://macpaw.com/store/cleanmymac",
+    "tags": [
+      "discount",
+      "software"
+    ],
+    "source": "csv",
+    "id": "clean-my-mac"
+  },
+  {
+    "name": "Qoddi",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "Qoddi is a web hosting platform which offers $250 per year for every student",
+    "verification": ".edu email or Student Pack",
+    "link": "https://blog.qoddi.com/flashdrive-student-program/",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "qoddi"
+  },
+  {
+    "name": "Autodesk",
+    "category": "Design & Creative Tools",
+    "type": "free",
+    "desc": "AutoDesk is a Software company for Architecture softwares. They give special discounts to students.",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.autodesk.com/education/edu-software/overview?sorting=featured&filters=individual",
+    "tags": [
+      "free",
+      "design"
+    ],
+    "source": "csv",
+    "id": "autodesk"
+  },
+  {
+    "name": "Audible",
+    "category": "Professional & Entertainment",
+    "type": "free",
+    "desc": "\"Access a selection of Audible Originals",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.amazon.com/hz/audible/mlp?ie=UTF8&tag=colinfgee-20",
+    "tags": [
+      "free",
+      "professional"
+    ],
+    "source": "csv",
+    "id": "audible"
+  },
+  {
+    "name": "YouNeedABudget",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Free budgeting software for college students with student ID",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.youneedabudget.com/college/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "youneedabudget"
+  },
+  {
+    "name": "Headspace",
+    "category": "Software & Development",
+    "type": "discount",
+    "desc": "85% off",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.headspace.com/studentplan",
+    "tags": [
+      "discount",
+      "software"
+    ],
+    "source": "csv",
+    "id": "headspace"
+  },
+  {
+    "name": "Apple",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Discounts on Apple Products for Students",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.apple.com/us-edu/store",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "apple"
+  },
+  {
+    "name": "Evernote",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Get 50% off a full year of Evernote Personal.",
+    "verification": ".edu email or Student Pack",
+    "link": "https://evernote.com/students",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "evernote"
+  },
+  {
+    "name": "Coursera",
+    "category": "Learning Platforms",
+    "type": "free",
+    "desc": "Get certified courses for free with Financial Aid",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.coursera.support/s/article/209819033-Apply-for-Financial-Aid-or-a-Scholarship?language=en_US",
+    "tags": [
+      "free",
+      "learning platforms"
+    ],
+    "source": "csv",
+    "id": "coursera"
+  },
+  {
+    "name": "Microsoft for Students",
+    "category": "AI & Research",
+    "type": "free",
+    "desc": "Free 8 Microsoft Certification. Required: .edu email address.",
+    "verification": ".edu email or Student Pack",
+    "link": "https://msftstudentcert.cloudreadyskills.com/",
+    "tags": [
+      "free",
+      "ai"
+    ],
+    "source": "csv",
+    "id": "microsoft-for-students"
+  },
+  {
+    "name": "Hulu for Students",
+    "category": "Professional & Entertainment",
+    "type": "free",
+    "desc": "Students: Get Hulu For Just $1.99/Month.",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.hulu.com/student",
+    "tags": [
+      "free",
+      "professional"
+    ],
+    "source": "csv",
+    "id": "hulu-for-students"
+  },
+  {
+    "name": "Expedia",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Expedia Students Travel Offer",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.expedia.com/student-travel-discounts",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "expedia"
+  },
+  {
+    "name": "Impact Soundworks",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Educational Offer in Impact Soundworks",
+    "verification": ".edu email or Student Pack",
+    "link": "https://impactsoundworks.com/support/#academic-discounts/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "impact-soundworks"
+  },
+  {
+    "name": "Oneplus",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Educational Discount on Oneplus Products",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.oneplus.in/education",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "oneplus"
+  },
+  {
+    "name": "Cursa",
+    "category": "Learning Platforms",
+    "type": "free",
+    "desc": "Get certified courses for free",
+    "verification": ".edu email or Student Pack",
+    "link": "https://cursa.app/en",
+    "tags": [
+      "free",
+      "learning platforms"
+    ],
+    "source": "csv",
+    "id": "cursa"
+  },
+  {
+    "name": "Envato Elements",
+    "category": "Design & Creative Tools",
+    "type": "free",
+    "desc": "Envato Elements for Students",
+    "verification": ".edu email or Student Pack",
+    "link": "https://elements.envato.com/pricing/students",
+    "tags": [
+      "free",
+      "design"
+    ],
+    "source": "csv",
+    "id": "envato-elements"
+  },
+  {
+    "name": "Alibaba Cloud for Students",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "Free cloud servers",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.alibabacloud.com/campaign/education",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "alibaba-cloud-for-students"
+  },
+  {
+    "name": "IRCTC",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Season Ticket Booking Concession for Students",
+    "verification": ".edu email or Student Pack",
+    "link": "https://indianrailways.gov.in/railwayboard/view_section.jsp?lang=0&id=0,2,281,880",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "irctc"
+  },
+  {
+    "name": "Indigo",
+    "category": "Software & Development",
+    "type": "discount",
+    "desc": "Total baggage allowance of 25Kgs (1 pc only) including the additional allowance of 10 kgs (collectively referred to as “",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.goindigo.in/add-on-services/student-discount.html",
+    "tags": [
+      "discount",
+      "software"
+    ],
+    "source": "csv",
+    "id": "indigo"
+  },
+  {
+    "name": "StudentMoneySaver",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Provide lucrative discounts on top brands for students",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.studentmoneysaver.co.uk/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "studentmoneysaver"
+  },
+  {
+    "name": "Dell",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Provide discounts on laptops and free delivery for students",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.dell.com/en-in/lp/student-laptop-discount#Featured-Student-Laptops",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "dell"
+  },
+  {
+    "name": "Lenovo Student Store",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Special discounts for College and School Students",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.lenovo.com/in/en/d/students-offer/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "lenovo-student-store"
+  },
+  {
+    "name": "Air India",
+    "category": "Professional & Entertainment",
+    "type": "free",
+    "desc": "Students enjoy up to 25% off on flight bookings",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.airindia.com/in/en/book/exclusive-deals/student-flight-offer.html",
+    "tags": [
+      "free",
+      "professional"
+    ],
+    "source": "csv",
+    "id": "air-india"
+  },
+  {
+    "name": "Mubi",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "90 days of hand-picked films for free. Only for students.",
+    "verification": ".edu email or Student Pack",
+    "link": "https://mubi.com/promos/student-india",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "mubi"
+  },
+  {
+    "name": "VOXI for Students",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Students get first month free.",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.voxi.co.uk/acquisition/students",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "voxi-for-students"
+  },
+  {
+    "name": "Amazon",
+    "category": "Professional & Entertainment",
+    "type": "free",
+    "desc": "Student concession on prime video",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.primevideo.com/",
+    "tags": [
+      "free",
+      "professional"
+    ],
+    "source": "csv",
+    "id": "amazon"
+  },
+  {
+    "name": "Macpaw",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Student offer upto 30%",
+    "verification": ".edu email or Student Pack",
+    "link": "https://macpaw.com/macpaw-student-discount?campaign=cmmx_search_sitelink_en&campaign=cmmx_search_brand_in_en&ci=16806056043&adgroupid=135530056059&adpos=&ck=cleanmymac%20discount&targetid=kwd-331823206928&match={if:p}&gnetwork=g&creative=591911619779&placement=&placecat=&accname=cmm&gclid=CjwKCAjw79iaBhAJEiwAPYwoCPikBA_zA5hEVpgUUyVjqLZnihdOCw1OfTYojxBtjJf2wcOTAGKP4RoCa4IQAvD_BwE",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "macpaw"
+  },
+  {
+    "name": "Samsung",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Get up to 10% off on Samsung products with Student Advantage Program",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.samsung.com/in/microsite/student-advantage/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "samsung"
+  },
+  {
+    "name": "HP",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Discounts",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.hp.com/in-en/shop/students/about-the-program",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "hp"
+  },
+  {
+    "name": "Flipkart",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Student concession on flipkart plus",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.flipkart.com/students-enrollment-store?",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "flipkart"
+  },
+  {
+    "name": "Spotify",
+    "category": "Professional & Entertainment",
+    "type": "discount",
+    "desc": "Student offer upto 50% on Spotify Premium",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.spotify.com/in-en/student/?utm_source=in-en_neev_contextual_text&utm_medium=paidsearch&utm_campaign=alwayson_asia_in_premiumbusiness_Student_brand_neev+contextual-mobile+text+phrase+in-en+google&gclid=Cj0KCQjwkt6aBhDKARIsAAyeLJ39ZqLWFVjo64WGLp_cNwrKx_3eiJ8GZ6_lUSUGpt8XrCngK2ApVgYaAoN0EALw_wcB&gclsrc=aw.ds",
+    "tags": [
+      "discount",
+      "professional"
+    ],
+    "source": "csv",
+    "id": "spotify"
+  },
+  {
+    "name": "Booktopia",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Student offer upto 10%",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.myunidays.com/AU/en-AU/partners/booktopia/view",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "booktopia"
+  },
+  {
+    "name": "Adobe",
+    "category": "Design & Creative Tools",
+    "type": "free",
+    "desc": "Student offer upto 65%",
+    "verification": ".edu email or Student Pack",
+    "link": "https://gateway.studentbeans.com/us/offer/89f9c9b4-d223-41b1-bf58-48f66d73362c?brand=adobe&category=tech-mobile&utm_source=affiliate&utm_medium=rakuten&utm_campaign=3781960:BrokeScholar&utm_content=3&utm_term=usnetwork&ranMID=44445&ranEAID=*LjTQqvRo5A&ranSiteID=.LjTQqvRo5A-CmG1u971Dcl4NiZHqsZEpA",
+    "tags": [
+      "free",
+      "design"
+    ],
+    "source": "csv",
+    "id": "adobe"
+  },
+  {
+    "name": "Lenovo",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Student offer upto 20%",
+    "verification": ".edu email or Student Pack",
+    "link": "https://lenovo.studentbeans.com/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "lenovo"
+  },
+  {
+    "name": "Netlify",
+    "category": "Cloud Services & Credits",
+    "type": "free",
+    "desc": "FREE server for website hosting",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.netlify.com/",
+    "tags": [
+      "free",
+      "cloud services"
+    ],
+    "source": "csv",
+    "id": "netlify"
+  },
+  {
+    "name": "Printful",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Free shipping on custom printed products",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.printful.com/student-deals",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "printful"
+  },
+  {
+    "name": "Realme",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "5% extra Disocunt on phones and gadgets",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.realme.com/eu/student-discount",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "realme"
+  },
+  {
+    "name": "Youtube",
+    "category": "Professional & Entertainment",
+    "type": "discount",
+    "desc": "1-month free trial and ₹79.00/month after trail",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.youtube.com/premium/student",
+    "tags": [
+      "discount",
+      "professional"
+    ],
+    "source": "csv",
+    "id": "youtube"
+  },
+  {
+    "name": "Spitfire Audio",
+    "category": "Professional & Entertainment",
+    "type": "free",
+    "desc": "30%-50% Discount on Digital Instruments",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.spitfireaudio.com/education-program",
+    "tags": [
+      "free",
+      "professional"
+    ],
+    "source": "csv",
+    "id": "spitfire-audio"
+  },
+  {
+    "name": "Ableton",
+    "category": "Professional & Entertainment",
+    "type": "free",
+    "desc": "50% Off on Ableton Live",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.ableton.com/en/shop/education/",
+    "tags": [
+      "free",
+      "professional"
+    ],
+    "source": "csv",
+    "id": "ableton"
+  },
+  {
+    "name": "Steinberg",
+    "category": "Professional & Entertainment",
+    "type": "free",
+    "desc": "Up to 50% Off on Steinberg Cubase",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.steinberg.net/education/students-teachers/",
+    "tags": [
+      "free",
+      "professional"
+    ],
+    "source": "csv",
+    "id": "steinberg"
+  },
+  {
+    "name": "Image-Line FL Studio",
+    "category": "Professional & Entertainment",
+    "type": "free",
+    "desc": "Discounts on FL Studio",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.image-line.com/edu-licenses/",
+    "tags": [
+      "free",
+      "professional"
+    ],
+    "source": "csv",
+    "id": "image-line-fl-studio"
+  },
+  {
+    "name": "Avid Pro Tools",
+    "category": "Professional & Entertainment",
+    "type": "free",
+    "desc": "Discounts on Avid Pro Tools",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.avid.com/academic-eligibility",
+    "tags": [
+      "free",
+      "professional"
+    ],
+    "source": "csv",
+    "id": "avid-pro-tools"
+  },
+  {
+    "name": "Antares",
+    "category": "Professional & Entertainment",
+    "type": "free",
+    "desc": "50% Off on Antares Tech Products",
+    "verification": ".edu email or Student Pack",
+    "link": "https://identit-e.com/antaresaudiotech",
+    "tags": [
+      "free",
+      "professional"
+    ],
+    "source": "csv",
+    "id": "antares"
+  },
+  {
+    "name": "Perplexity",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Perplexity 1-Year Free Pro Subscription with Comet",
+    "verification": ".edu email or Student Pack",
+    "link": "https://pplx.ai/education-plan",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "perplexity"
+  },
+  {
+    "name": "Requestly",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "Free 1-year Requestly Professional (worth $270) via GitHub Student Pack",
+    "verification": ".edu email or Student Pack",
+    "link": "https://requestly.com/github-education/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "requestly"
+  },
+  {
+    "name": "PDF2GO",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "\"PDF2GO 1-Year Free Education Subscription for Students and Teachers in Colleges",
+    "verification": ".edu email or Student Pack",
+    "link": "https://www.pdf2go.com/solution/education",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "pdf2go"
+  },
+  {
+    "name": "Gemini",
+    "category": "Software & Development",
+    "type": "free",
+    "desc": "\"Gemini 1-Year free Pro Subscription",
+    "verification": ".edu email or Student Pack",
+    "link": "https://gemini.google/students/",
+    "tags": [
+      "free",
+      "software"
+    ],
+    "source": "csv",
+    "id": "gemini"
+  }
+]

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="180" height="180" rx="38" fill="url(#bg)"/>
+  <!-- Graduation cap board -->
+  <polygon points="90,26 148,56 90,86 32,56" fill="white"/>
+  <!-- Cap body -->
+  <path d="M42 68 Q90 93 138 68 L138 86 Q90 111 42 86 Z" fill="white"/>
+  <!-- Tassel string -->
+  <line x1="90" y1="88" x2="126" y2="67" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+  <!-- Tassel bead -->
+  <circle cx="128" cy="64" r="6" fill="#1d4ed8"/>
+  <!-- Sparkle -->
+  <path d="M142 32 L145 44 L157 47 L145 50 L142 62 L139 50 L127 47 L139 44 Z" fill="#4ade80"/>
+</svg>

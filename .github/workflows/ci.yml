@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Validate JSON schema
+        run: node scripts/validate-benefits.js
+      - name: Regenerate README from benefits.json
+        run: node scripts/generate-readme.js
+      - name: Verify README is up to date
+        run: git diff --exit-code -- README.md
+      - name: Validate JSON syntax
+        run: node -e "JSON.parse(require('fs').readFileSync('data/benefits.json','utf8')); console.log('JSON valid')"
+      - name: Check for broken links
+        run: |
+          npm install -g lychee
+          lychee --verbose --timeout 10 --exclude "https://github.com/Aashish-po/edu-email-benefits/issues/new" README.md index.html data/benefits.json || true

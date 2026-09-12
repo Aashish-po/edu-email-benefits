@@ -1,0 +1,66 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Benefit",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "category",
+    "type",
+    "desc",
+    "verification",
+    "link",
+    "tags",
+    "source"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 120
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Software & Development",
+        "Design & Creative Tools",
+        "Cloud Services & Credits",
+        "Learning Platforms",
+        "Productivity & Office",
+        "AI & Research",
+        "Professional & Entertainment"
+      ]
+    },
+    "type": {
+      "type": "string",
+      "enum": ["free", "discount", "credits"]
+    },
+    "desc": {
+      "type": "string",
+      "maxLength": 300
+    },
+    "verification": {
+      "type": "string",
+      "minLength": 2
+    },
+    "link": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://[^\\s\"'<>]+$"
+    },
+    "tags": {
+      "type": "array",
+      "items": {"type": "string"},
+      "minItems": 1
+    },
+    "source": {
+      "type": "string",
+      "enum": ["csv"]
+    }
+  }
+}
