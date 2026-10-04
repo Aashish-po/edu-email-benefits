@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /data/
-Sitemap: https://aashish-po.github.io/edu-email-benefits/sitemap.xml
+Disallow: /#
+
+Sitemap: https://aashish-po.github.io/edu-email-benefits/public/sitemap.xml
